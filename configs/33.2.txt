@@ -1,5 +1,4 @@
 # Подписка 33.2 | CIDR VK/Ya/CDN/Beeline (igareck, полный)
-vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%5B%2ACIDR%5D%20VK
-vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=edge#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%5B%2ACIDR%5D%20VK
-vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=ios#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%5B%2ACIDR%5D%20VK
-vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@212.233.94.48:80?encryption=none&flow=xtls-rprx-vision&security=tls&sni=nl.ezhiknet.work&type=tcp&headerType=none&fp=safari#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%5B%2ACIDR%5D%20VK
+vless://b2622744-bca9-43d0-9867-76e1dc299100@185.86.145.183:443?security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
+vless://b2622744-bca9-43d0-9867-76e1dc299100@185.86.145.183:443?security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
+vless://b2622744-bca9-43d0-9867-76e1dc299100@185.86.145.183:443?security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK
