@@ -1,6 +1,7 @@
 # Подписка 20.1.txt | Proxy-List (короткий)
 vless://fcdfed39-51aa-4bb5-beb7-61b0357e36b9@199.232.20.113:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&alpn=h2&fp=chrome&type=xhttp&sni=www.firefox.com&mode=auto&path=%2F%3FTelegram---EVAY_VPN---EVAY_VPN---EVAY_VPN---EVAY_VPN&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%220-0%22%7D&insecure=0&host=fcdsxalkkkp.global.ssl.fastly.net&allowInsecure=0#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-vmess://5c040f1d-45db-43bd-8d46-e4950e433735@151.242.31.105:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%E2%9D%8413@oneclickvpnkeys
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@169.197.141.204:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%E2%9B%B8%EF%B8%8F40@oneclickvpnkeys
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@38.64.138.187:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#%E2%9B%B8%EF%B8%8F44@oneclickvpnkeys
 hy2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@206.71.158.41:35000/?sni=api.kermanshahi.org&obfs=salamander&obfs-password=%40JavidnamanIran-Javid-SHAH-KingRezaPahlavi#HP71%20%284%29
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.174.203:443#DE   SHADOWSOCKS-TCP-NTLS - Alibaba US Technology Co., Ltd.  47.254.174.203
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?type=tcp&security=reality&sni=cloudflare.com&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#DE   VLESS-TCP-RLT - tal.de GmbH  212.60.154.7
@@ -123,4 +124,3 @@ ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aTcvdTE2eU4rcGtldFhJQzhwbnV0Q2tNcDd
 vless://423b1d79-08c4-403f-9d5e-c541f791b55f@138.249.20.37:443?type=tcp&security=reality&sni=eu-central.cendora.ru&fp=chrome&flow=xtls-rprx-vision&pbk=b-Cm9hX-3UHsS1L_lnUB6AMjuKhlN1IDdBbZ506itjI&sid=00bca5982f82d083#FI   VLESS-TCP-RLT  138.249.20.37
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.190.19:19999#GB   SHADOWSOCKS-TCP-NTLS - AS-GLOBALTELEHOST  172.99.190.19
 vmess://eyJ2IjoiMiIsInBzIjoiVVMgXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFx1MjUwNyBWTUVTUy1UQ1AtVExTIC0gR1RUIENvbW11bmljYXRpb25zIEluYy4gXHUyNTA3IDY0LjIwNC4xNDcuNTMiLCJhZGQiOiI2NC4yMDQuMTQ3LjUzIiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJob3N0IjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRWUpjdTUxbWp2R3kyMERZeUdqOVJQV2NYS3cwRk5ZVERXTlUzZQ@194.38.23.137:51348#UA   SHADOWSOCKS-TCP-NTLS - Rices Privately owned enterprise  194.38.23.137
